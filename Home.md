@@ -18,3 +18,4 @@ Welcome to the AutoBuild-OpenWrt wiki!
 
 9. 2020-09-03 第九次测试
 
+10. 2020-09-08 第十次测试
